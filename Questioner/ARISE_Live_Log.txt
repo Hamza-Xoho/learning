@@ -1,0 +1,40 @@
+
+============================================================
+IDEA 28: I want to make a social media platform that rewards users for creating and sharing content.
+Vagueness: 6/6
+Phases: scope
+────────────────────────────────────────────────────────────
+
+🔍 INTERVIEWER [SCOPE]:
+Your idea of creating a social media platform that rewards users for creating and sharing content has come a long way, and it's exciting to see where this vision takes you.
+
+To get started on the realistic scope, I have a few questions:
+
+1. What kind of content would you want to be rewarded for? Would it be specific niches like art, music, or writing, or a broader range of topics?
+2. What would be the smallest version of this platform that would still prove the core idea? For example, would it be a simple blog or a more interactive experience, like a forum or a community-driven project?
+
+💬 USER [SCOPE]:
+Honestly, I'm thinking of rewarding users for content that's both creative and socially beneficial. For example, if someone shares a poem or a short story that raises awareness about mental health, they could get rewarded with virtual "good deeds" that can be donated to a real-life charity.
+
+As for the smallest version, I think a simple blog or micro-blogging platform would be a great starting point. I've always been fascinated by the idea of a "tipping point" where people start sharing and engaging with content more deeply. Maybe a small, invite-only community where people can share their passions and get recognized for their contributions. That way, I can test the core idea and see if it has legs without over-complicating things.
+
+────────────────────────────────────────────────────────────
+📋 SYNTHESIS:
+**IDEA**: A social media platform that rewards users for creating and sharing content that is both creative and socially beneficial, such as raising awareness about mental health.
+
+**WHO**: The target audience appears to be individuals who value creativity, social impact, and community engagement. This may include artists, writers, musicians, and individuals who are passionate about social causes.
+
+**PROBLEM**: The core pain point being solved is the lack of motivation and engagement on social media platforms, particularly for content that is not commercially driven. Users may feel discouraged or unappreciated for sharing content that is not widely popular or profitable.
+
+**MOTIVATION**: The person behind the idea cares about creating a platform that rewards users for their creativity and social contributions, and values the potential to inspire and motivate others to create and share meaningful content.
+
+**VISION**: Success would be measured by the platform's ability to foster a community of engaged and motivated users who create and share content that is both creative and socially beneficial. This could lead to a positive impact on society, such as increased awareness and support for social causes.
+
+**RISKS**: The biggest risks or assumptions include:
+
+* The effectiveness of the reward system in motivating users to create and share content
+* The ability to attract and retain a diverse and engaged user base
+* The potential for the platform to be seen as manipulative or exploitative if the reward system is not fair or transparent
+* The challenge of balancing the creative and social aspects of the platform with the need for user engagement and retention
+
+**MVP**: The smallest version of this platform that would prove the core idea is a simple, invite-only micro-blogging platform that rewards users for sharing content that is both creative and socially beneficial. This would allow the creator to test the core idea and gather feedback from a small, engaged user base before expanding the platform.
